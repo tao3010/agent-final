@@ -1,0 +1,6 @@
+处理文件：{{ file }}
+访问角色：{{ role }}
+检测与策略汇总：
+{% for e in events %}- {{ e.type }}: {{ e.action }} × {{ e.count }}
+{% endfor %}
+请给出合规解释。

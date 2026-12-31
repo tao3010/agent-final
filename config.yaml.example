@@ -1,0 +1,28 @@
+# 复制为 config.yaml 后使用
+# config.yaml 已被 .gitignore 排除，不会提交到 Git
+
+# --- LLM 配置（任意 OpenAI 兼容接口，改下面三行即可随时换模型）---
+# 常用组合（api_key_env 填你的密钥，或填环境变量名）：
+#   Ollama 本地: http://localhost:11434/v1      qwen3.5:4b        ollama
+#   DeepSeek:    https://api.deepseek.com       deepseek-chat     sk-你的key
+#   Qwen:        https://dashscope.aliyuncs.com/compatible-mode/v1  qwen-plus  sk-你的key
+#   OpenAI:      https://api.openai.com/v1      gpt-4o-mini       sk-你的key
+# 也可以用命令行 --model / --base-url 临时覆盖
+llm:
+  provider: "ollama"
+  base_url: "http://localhost:11434/v1"
+  model: "qwen3.5:4b"
+  # 本地模型不需要真实密钥，随便填即可；也可以写环境变量名
+  api_key_env: "ollama"
+  # 默认关闭本地模型（纯规则检测更快）；演示本地模型时改为 true 或命令加 --llm
+  enabled: false
+
+# --- 生成参数 ---
+generation:
+  temperature: 0.2
+  top_p: 0.9
+  max_tokens: 1024
+
+# --- 策略配置 ---
+policy:
+  path: "policies.yaml"

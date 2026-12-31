@@ -1,0 +1,36 @@
+# 脱敏策略配置
+# 动作：allow（放行）/ mask（脱敏）/ block（阻断）/ approve（需审批）
+# 未列出的类型使用 default_action
+
+default_action: mask
+
+roles:
+  # 分析员：可联系客户，但身份证、银行卡、姓名、地址必须脱敏；企业敏感信息需人工审批
+  analyst:
+    id_card: mask
+    bank_card: mask
+    name: mask
+    address: mask
+    phone: allow
+    email: allow
+    confidential: approve
+
+  # 管理员：可看原文，但所有访问都会记入审计日志
+  admin:
+    id_card: allow
+    bank_card: allow
+    name: allow
+    address: allow
+    phone: allow
+    email: allow
+    confidential: allow
+
+  # 外部请求：身份证、银行卡、姓名、地址、企业敏感信息一律阻断，联系方式脱敏
+  external:
+    id_card: block
+    bank_card: block
+    name: block
+    address: block
+    confidential: block
+    phone: mask
+    email: mask

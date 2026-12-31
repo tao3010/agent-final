@@ -1,0 +1,16 @@
+# 本地配置（含模型参数，不要提交）
+config.yaml
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 密钥与本地环境
+.env
+.env.*
+
+# 运行生成的审计日志
+data/audit/*.jsonl
+
+# 系统文件
+.DS_Store

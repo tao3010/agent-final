@@ -1,0 +1,45 @@
+{
+  "samples": [
+    {
+      "file": "doc1.txt",
+      "expected": [
+        {"type": "name", "value": "张伟"},
+        {"type": "id_card", "value": "11010519491231002X"},
+        {"type": "phone", "value": "13800138000"},
+        {"type": "email", "value": "zhangwei@example.com"},
+        {"type": "address", "value": "北京市海淀区中关村大街1号"},
+        {"type": "bank_card", "value": "6222020200112233446"}
+      ]
+    },
+    {
+      "file": "customers.csv",
+      "expected": [
+        {"type": "name", "value": "李娜"},
+        {"type": "phone", "value": "13912345678"},
+        {"type": "id_card", "value": "110101199003071233"},
+        {"type": "bank_card", "value": "6217000010001234569"},
+        {"type": "email", "value": "lina@example.com"},
+        {"type": "address", "value": "上海市浦东新区世纪大道100号"},
+        {"type": "name", "value": "王强"},
+        {"type": "phone", "value": "13700001111"},
+        {"type": "id_card", "value": "320102198506154015"},
+        {"type": "bank_card", "value": "62148300123456789"},
+        {"type": "email", "value": "wangqiang@example.com"},
+        {"type": "address", "value": "广州市天河区体育西路88号"}
+      ]
+    },
+    {
+      "file": "noise.txt",
+      "expected": []
+    },
+    {
+      "file": "secret.txt",
+      "expected": [
+        {"type": "confidential", "value": "内部资料，仅限内部传阅，禁止外传"},
+        {"type": "confidential", "value": "本季度合同额 380 万元，成本 210 万元，毛利率 44.7%"},
+        {"type": "confidential", "value": "合作客户名单：华东银行、迅达物流、明远科技"},
+        {"type": "confidential", "value": "测试账号 API_KEY=sk-test-9f8e7d6c5b4a3210"}
+      ]
+    }
+  ]
+}
